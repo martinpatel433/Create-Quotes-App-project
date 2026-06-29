@@ -1,4 +1,4 @@
-// Quotes Data with updated placeholder images
+
 const quotes = [
     {
         quote: "The greatest glory in living lies not in never falling, but in rising every time we fall.",
@@ -182,17 +182,17 @@ const quotes = [
     }
 ];
 
-// Target the DOM element where cards will be rendered
+
 const quotesGrid = document.getElementById('quotes-grid');
 
-// Function to render quotes dynamically
+
 function renderQuotes() {
     quotes.forEach(item => {
-        // Create the card container
+       
         const card = document.createElement('div');
         card.classList.add('quote-card');
 
-        // Populate card content with template literal strings safely
+        
         card.innerHTML = `
             <img class="card-img" src="${item.imgurl}" alt="${item.author}" loading="lazy">
             <div class="card-content">
@@ -204,10 +204,10 @@ function renderQuotes() {
             </div>
         `;
 
-        // Append card to grid container
+        
         quotesGrid.appendChild(card);
     });
 }
 
-// Execute the function when the page runs
+
 renderQuotes();

@@ -1,4 +1,4 @@
-/* Reset & Base Styles */
+
 * {
     margin: 0;
     padding: 0;
@@ -14,7 +14,7 @@ body {
     min-height: 100vh;
 }
 
-/* Header */
+
 header {
     background: linear-gradient(135deg, #4f46e5, #06b6d4);
     color: white;
@@ -33,7 +33,7 @@ header p {
     opacity: 0.9;
 }
 
-/* Container Grid */
+
 .quotes-container {
     max-width: 1200px;
     margin: 2rem auto;
@@ -44,7 +44,7 @@ header p {
     flex-grow: 1;
 }
 
-/* Quote Cards */
+
 .quote-card {
     background: white;
     border-radius: 12px;
@@ -111,7 +111,7 @@ header p {
     margin-top: 0.25rem;
 }
 
-/* Footer */
+
 footer {
     text-align: center;
     padding: 1.5rem;
